@@ -1,0 +1,56 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="kz.avtodrom.pavlodar"
+4    android:versionCode="1"
+5    android:versionName="0.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+11-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:2:5-79
+11-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:2:22-76
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:3:5-81
+12-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:3:22-78
+13
+14    <uses-feature
+14-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:4:5-91
+15        android:name="android.hardware.location.gps"
+15-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:4:19-63
+16        android:required="false" />
+16-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:4:64-88
+17
+18    <application
+18-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:5:5-18:19
+19        android:debuggable="true"
+20        android:extractNativeLibs="false"
+21        android:label="Автодром Павлодар"
+21-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:7:9-42
+22        android:theme="@style/AppTheme"
+22-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:6:9-40
+23        android:usesCleartextTraffic="false" >
+23-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:8:9-45
+24        <activity
+24-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:9:9-17:20
+25            android:name="kz.avtodrom.pavlodar.MainActivity"
+25-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:10:13-41
+26            android:exported="true"
+26-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:11:13-36
+27            android:screenOrientation="portrait" >
+27-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:12:13-49
+28            <intent-filter>
+28-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:13:13-16:29
+29                <action android:name="android.intent.action.MAIN" />
+29-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:14:17-69
+29-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:14:25-66
+30
+31                <category android:name="android.intent.category.LAUNCHER" />
+31-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:15:17-77
+31-->/workspaces/AvtodromPavlodar/AvtodromPavlodarAndroid/app/src/main/AndroidManifest.xml:15:27-74
+32            </intent-filter>
+33        </activity>
+34    </application>
+35
+36</manifest>
