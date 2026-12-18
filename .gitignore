@@ -1,0 +1,39 @@
+# Android / Gradle
+.gradle/
+**/.gradle/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Generated APK / AAB
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# Temporary archives and patches
+*.zip
+*.tar
+*.tar.gz
+*.patch
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local source backups
+backups/
+**/backups/
+*.bak
+*.save
+*.before
+*.before_*
+*.ktsq
+
+*.bak_*
+backups_*.kt
